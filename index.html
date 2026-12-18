@@ -3,71 +3,1100 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#f6f5f1" />
-  <meta name="description" content="Conversion-focused websites for independent auto repair shops, restaurants, and local service businesses. Built to turn local searches into real enquiries." />
-  <title>Local Made — Websites that bring local businesses more customers</title>
+  <meta name="theme-color" content="#FAF6EE" />
+  <meta name="description" content="Warm, fast, conversion-focused websites for independent auto repair shops, neighborhood restaurants, plumbers, and local service businesses across Texas, the UK, and Canada." />
+  <title>Local Made — Handcrafted websites for local businesses</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..800;1,9..144,500..700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="#top" aria-label="Local Made home"><span class="brand-mark">L<span>.</span></span><span>local<span class="brand-light">made</span></span></a>
-    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
-    <nav class="nav-links" aria-label="Main navigation">
-      <a href="#work">Our work</a><a href="#benefits">Why a website</a><a href="#pricing">Pricing</a>
-      <a class="nav-cta" href="#contact">Let’s talk <span>↗</span></a>
-    </nav>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner container">
+      <a class="brand" href="#top" aria-label="Local Made home">
+        <span class="brand-mark" aria-hidden="true">L<span class="brand-dot">.</span></span>
+        <span class="brand-wordmark">local<span class="brand-light">made</span></span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="site-nav"
+      >
+        <span class="menu-line"></span>
+        <span class="menu-line"></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="#work">Work</a>
+        <a class="nav-link" href="#before-after">Why Us</a>
+        <a class="nav-link" href="#process">Process</a>
+        <a class="nav-link" href="#pricing">Pricing</a>
+        <a class="nav-link" href="#faq">FAQ</a>
+        <a class="btn btn-primary nav-cta" href="#contact">
+          Get a free mockup <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <section class="hero section-wrap" id="top">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="status-dot"></span> SMALL BUSINESS, BIG FIRST IMPRESSION</div>
-        <h1>More than a website.<br /><span>A better way to</span><br />get found.</h1>
-        <p class="hero-lede">We make fast, thoughtful websites that help local businesses turn nearby searches into new customers.</p>
-        <div class="hero-actions"><a class="button button-dark" href="#contact">Get a free mockup <span>↗</span></a><a class="text-link" href="#work">See what we make <span>↓</span></a></div>
-        <div class="hero-foot"><div class="avatar-stack"><span>R</span><span>+</span></div><p>A small, hands-on team<br /><strong>Built around your business.</strong></p><span class="hero-foot-line"></span><p class="markets">TX&nbsp; · &nbsp;UK&nbsp; · &nbsp;CA</p></div>
-      </div>
-      <div class="hero-art" aria-label="Website preview for an auto repair shop">
-        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
-        <div class="browser-card">
-          <div class="browser-bar"><div class="browser-dots"><i></i><i></i><i></i></div><div class="address">northsideauto.com</div><span class="browser-menu">•••</span></div>
-          <div class="demo-site">
-            <div class="demo-nav"><b>✳ NORTHSIDE</b><span>Services&nbsp;&nbsp;&nbsp; About&nbsp;&nbsp;&nbsp; Contact</span><em>CALL NOW ↗</em></div>
-            <div class="demo-content"><div class="demo-kicker">YOUR NEIGHBORHOOD AUTO EXPERTS</div><h2>Good cars.<br />Great care.</h2><p>Honest repairs to keep you moving.</p><div class="demo-buttons"><b>BOOK A VISIT&nbsp; ↗</b><span>☎ (512) 555-0142</span></div></div>
-            <div class="demo-bottom"><span>★★★★★ &nbsp; 4.9 from 240+ local drivers</span><span>ASE CERTIFIED &nbsp; · &nbsp; FAMILY OWNED</span></div>
-            <div class="demo-wheel">✳</div>
+  <main id="main-content">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            SMALL BUSINESS, BIG FIRST IMPRESSION
+          </div>
+
+          <h1 class="hero-title">
+            Websites that feel <em>local</em>, and keep the phone ringing.
+          </h1>
+
+          <p class="hero-lede">
+            We’re Ryan &amp; a friend—a hands-on studio crafting warm, fast, mobile-first websites for independent garages, neighborhood bistros, and local trades.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="#contact">
+              Get a free mockup <span aria-hidden="true">↗</span>
+            </a>
+            <a class="btn btn-secondary btn-lg" href="#work">
+              See what we build <span aria-hidden="true">↓</span>
+            </a>
+          </div>
+
+          <div class="hero-trust">
+            <div class="avatar-stack" aria-hidden="true">
+              <span class="avatar-pill avatar-terracotta">R</span>
+              <span class="avatar-pill avatar-marigold">+</span>
+            </div>
+            <div class="trust-copy">
+              <strong>Built directly by us—no templates, no handoffs.</strong>
+              <span class="trust-meta">Serving TX · UK · CA &nbsp;·&nbsp; Launch in ~5 days</span>
+            </div>
           </div>
         </div>
-        <div class="float-card review-card"><div class="review-stars">★★★★★</div><strong>“The easiest shop to book.”</strong><span>Real reviews build real trust.</span></div>
-        <div class="float-card call-card"><span class="call-icon">↗</span><div><strong>One tap to call</strong><span>Make the next step easy</span></div></div>
-        <div class="art-caption"><span>01 / A LOCAL BUSINESS, ONLINE</span><span>DESIGNED TO GET THE PHONE RINGING</span></div>
+
+        <!-- INTERACTIVE LIVE CONCEPT SWITCHER -->
+        <div class="hero-showcase" data-switcher="hero">
+          <div class="switcher-header">
+            <span class="switcher-label">PREVIEW A LIVE CONCEPT:</span>
+            <div class="switcher-tabs" role="tablist" aria-label="Choose a local business concept">
+              <button
+                class="switcher-tab is-active"
+                type="button"
+                role="tab"
+                id="tab-auto"
+                data-tab="auto"
+                aria-selected="true"
+                aria-controls="panel-auto"
+              >
+                Auto Shop
+              </button>
+              <button
+                class="switcher-tab"
+                type="button"
+                role="tab"
+                id="tab-bistro"
+                data-tab="bistro"
+                aria-selected="false"
+                aria-controls="panel-bistro"
+                tabindex="-1"
+              >
+                Neighborhood Bistro
+              </button>
+              <button
+                class="switcher-tab"
+                type="button"
+                role="tab"
+                id="tab-plumbing"
+                data-tab="plumbing"
+                aria-selected="false"
+                aria-controls="panel-plumbing"
+                tabindex="-1"
+              >
+                Local Plumber
+              </button>
+            </div>
+          </div>
+
+          <div class="browser-stage">
+            <!-- PANEL 1: AUTO SHOP -->
+            <div
+              class="concept-panel is-active"
+              role="tabpanel"
+              id="panel-auto"
+              aria-labelledby="tab-auto"
+              data-panel="auto"
+            >
+              <div class="browser-frame">
+                <div class="browser-bar">
+                  <div class="browser-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                  <div class="browser-url">northsideauto.com</div>
+                  <span class="browser-badge">MOBILE READY</span>
+                </div>
+                <div class="browser-body concept-auto">
+                  <div class="mini-nav">
+                    <span class="mini-brand">✳ NORTHSIDE AUTO</span>
+                    <span class="mini-cta">CALL (512) 555-0142</span>
+                  </div>
+                  <div class="mini-hero-media">
+                    <img
+                      src="assets/auto-garage.png"
+                      alt="Sunlit independent neighborhood auto repair workshop with a classic car"
+                      width="1200"
+                      height="800"
+                    />
+                    <span class="media-pill">★ 4.9 · 240+ LOCAL DRIVERS</span>
+                  </div>
+                  <div class="mini-content">
+                    <span class="mini-kicker">ASE CERTIFIED · FAMILY OWNED SINCE 2009</span>
+                    <h2 class="mini-title">Good cars. Honest repairs.</h2>
+                    <p class="mini-copy">Brakes, diagnostics, and everyday maintenance without the dealership runaround.</p>
+                    <div class="mini-actions">
+                      <span class="mini-btn-primary">Book a bay ↗</span>
+                      <span class="mini-btn-ghost">See services</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="floating-sticker sticker-review">
+                <div class="sticker-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                <strong>“Easiest garage to book.”</strong>
+                <span>Click-to-call + Google reviews up front</span>
+              </div>
+            </div>
+
+            <!-- PANEL 2: NEIGHBORHOOD BISTRO -->
+            <div
+              class="concept-panel"
+              role="tabpanel"
+              id="panel-bistro"
+              aria-labelledby="tab-bistro"
+              data-panel="bistro"
+              hidden
+            >
+              <div class="browser-frame">
+                <div class="browser-bar">
+                  <div class="browser-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                  <div class="browser-url">littlefigbistro.com</div>
+                  <span class="browser-badge">ONLINE MENU</span>
+                </div>
+                <div class="browser-body concept-bistro">
+                  <div class="mini-nav">
+                    <span class="mini-brand">little<em>fig</em></span>
+                    <span class="mini-cta">RESERVE A TABLE</span>
+                  </div>
+                  <div class="mini-hero-media">
+                    <img
+                      src="assets/bistro-table.png"
+                      alt="Sunlit neighborhood bistro brunch table with coffee and terracotta ceramics"
+                      width="1200"
+                      height="800"
+                    />
+                    <span class="media-pill">OPEN TUE–SUN · FROM 8AM</span>
+                  </div>
+                  <div class="mini-content">
+                    <span class="mini-kicker">BRUNCH · SPECIALTY COFFEE · NATURAL WINE</span>
+                    <h2 class="mini-title">A little taste of the neighborhood.</h2>
+                    <p class="mini-copy">Seasonal plates, warm sourdough, and a menu you can actually read on your phone.</p>
+                    <div class="mini-actions">
+                      <span class="mini-btn-primary">Browse menu ↗</span>
+                      <span class="mini-btn-ghost">Directions</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="floating-sticker sticker-review">
+                <div class="sticker-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                <strong>“No more squinting at PDFs.”</strong>
+                <span>Fast mobile menu &amp; one-tap booking</span>
+              </div>
+            </div>
+
+            <!-- PANEL 3: LOCAL PLUMBER -->
+            <div
+              class="concept-panel"
+              role="tabpanel"
+              id="panel-plumbing"
+              aria-labelledby="tab-plumbing"
+              data-panel="plumbing"
+              hidden
+            >
+              <div class="browser-frame">
+                <div class="browser-bar">
+                  <div class="browser-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                  <div class="browser-url">everflowplumbing.co</div>
+                  <span class="browser-badge">24/7 CALL-OUT</span>
+                </div>
+                <div class="browser-body concept-plumbing">
+                  <div class="mini-nav">
+                    <span class="mini-brand">EVERFLOW CO.</span>
+                    <span class="mini-cta">URGENT HELP ↗</span>
+                  </div>
+                  <div class="mini-hero-media">
+                    <img
+                      src="assets/plumbing-craft.png"
+                      alt="Sunlit renovated home interior featuring modern brass and copper plumbing craftsmanship"
+                      width="1200"
+                      height="800"
+                    />
+                    <span class="media-pill">LICENSED &amp; INSURED · 180+ REVIEWS</span>
+                  </div>
+                  <div class="mini-content">
+                    <span class="mini-kicker">SAME-DAY DISPATCH · UPFRONT QUOTES</span>
+                    <h2 class="mini-title">Leaks don’t wait. Neither do we.</h2>
+                    <p class="mini-copy">Emergency repairs, boiler installs, and clean copper work backed by a local guarantee.</p>
+                    <div class="mini-actions">
+                      <span class="mini-btn-primary">Call now ↗</span>
+                      <span class="mini-btn-ghost">Service areas</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="floating-sticker sticker-review">
+                <div class="sticker-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                <strong>“Called in 30 seconds flat.”</strong>
+                <span>Clear service zones &amp; emergency tap-to-call</span>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
-      <div class="hero-bottom-rule"><span>BUILT FOR THE PEOPLE WHO KEEP TOWN RUNNING</span><div><span>Auto repair</span><i>✳</i><span>Restaurants</span><i>✳</i><span>Home services</span></div><span>SCROLL TO EXPLORE ↓</span></div>
+
+      <div class="hero-strip" aria-label="Industries we serve">
+        <div class="container hero-strip-inner">
+          <span class="strip-label">BUILT FOR THE FOLKS WHO KEEP TOWN RUNNING</span>
+          <div class="strip-tags">
+            <span>Auto Repair</span>
+            <i aria-hidden="true">✳</i>
+            <span>Restaurants &amp; Cafés</span>
+            <i aria-hidden="true">✳</i>
+            <span>Plumbers &amp; Trades</span>
+            <i aria-hidden="true">✳</i>
+            <span>Local Catering</span>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <section class="work-section section-wrap" id="work">
-      <div class="section-heading"><div><div class="eyebrow">A FEW GOOD STARTING POINTS</div><h2>Made for your kind<br />of business.</h2></div><p>Not a one-size-fits-all template. A clear, welcoming first impression built around the way your customers choose you.</p></div>
-      <div class="work-grid">
-        <article class="work-card work-auto"><div class="work-preview auto-preview"><div class="preview-top"><b>✳ WEST &amp; SONS</b><span>ABOUT &nbsp; SERVICES &nbsp; CONTACT</span><i>BOOK A REPAIR ↗</i></div><div class="auto-scene"><div class="scene-copy"><small>INDEPENDENT · TRUSTED · LOCAL</small><strong>Your car,<br />in good hands.</strong><span>HONEST WORK. EVERY MILE.</span></div><div class="car-shape"><div></div></div></div><div class="preview-caption">15 YEARS OF KEEPING DALLAS MOVING &nbsp; · &nbsp; ★★★★★</div></div><div class="work-meta"><div><span class="work-index">01 / AUTO REPAIR</span><h3>More trust before<br />they turn the key.</h3></div><span class="round-arrow">↗</span></div><p class="work-desc">Services, customer reviews, and click-to-call—right where drivers need them.</p><div class="tag-row"><span>Click-to-call</span><span>Reviews</span><span>Maps</span></div></article>
-        <article class="work-card work-food"><div class="work-preview food-preview"><div class="food-nav"><b>little<span>fig</span></b><span>MENU &nbsp;&nbsp; OUR STORY &nbsp;&nbsp; FIND US</span><i>ORDER ONLINE</i></div><div class="food-scene"><div class="plate plate-one"></div><div class="plate plate-two"></div><div class="food-title"><small>GOOD FOOD, RIGHT AROUND THE CORNER</small><strong>A little<br />taste of home.</strong><span>BRUNCH · COFFEE · GOOD COMPANY</span></div></div><div class="food-footer">TUESDAY—SUNDAY &nbsp; · &nbsp; OPEN FROM 8AM &nbsp; · &nbsp; ★★★★★</div></div><div class="work-meta"><div><span class="work-index">02 / RESTAURANT</span><h3>Put your menu<br />in the spotlight.</h3></div><span class="round-arrow">↗</span></div><p class="work-desc">A warm welcome, a browsable menu, and a simple way to book or order.</p><div class="tag-row"><span>Online menu</span><span>Reservations</span><span>Mobile-first</span></div></article>
-        <article class="work-card work-plumb"><div class="work-preview plumb-preview"><div class="plumb-nav"><b>EVERFLOW <span>PLUMBING CO.</span></b><span>WHAT WE DO &nbsp; ABOUT &nbsp; REVIEWS</span><i>GET A QUOTE ↗</i></div><div class="plumb-scene"><div class="pipe-art"><div class="pipe-v"></div><div class="pipe-h"></div><div class="pipe-tap">⌁</div><div class="water-drop"></div></div><div class="plumb-copy"><small>HERE WHEN YOU NEED US</small><strong>Leaks don’t<br />wait. Neither<br />do we.</strong><span>24/7 EMERGENCY CALL-OUTS</span></div></div><div class="plumb-bottom"><span>LOCAL &amp; LICENSED</span><span>✳ &nbsp; 4.9 / 5 FROM 180+ CUSTOMERS</span></div></div><div class="work-meta"><div><span class="work-index">03 / PLUMBING</span><h3>Get the call when<br />it matters most.</h3></div><span class="round-arrow">↗</span></div><p class="work-desc">Clear services, service-area maps, and a fast path to urgent help.</p><div class="tag-row"><span>Emergency calls</span><span>Service areas</span><span>Quote form</span></div></article>
-      </div><div class="demo-note"><span>✳</span> These are concept previews. Let’s make the right one yours.</div>
-      <a class="client-feature" href="https://superserv.lk" target="_blank" rel="noreferrer"><div class="client-monogram">S<span>✳</span></div><div class="client-feature-copy"><span class="work-index">SELECTED CLIENT · CATERING · SRI LANKA</span><h3>SuperServ — serving good food at scale.</h3><p>Official website for one of Sri Lanka’s leading catering companies, with clear pathways to services, clients, careers, downloads, and contact.</p><div class="client-pages"><span>HOME</span><span>ABOUT US</span><span>SERVICES</span><span>OUR CLIENTS</span><span>WORK FOR US</span><span>DOWNLOADS</span><span>CONTACT US</span></div></div><span class="client-visit">VISIT SITE ↗</span></a>
+    <!-- SELECTED WORK & FEATURED CLIENT -->
+    <section class="work-section section-pad" id="work" data-reveal>
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="eyebrow">SELECTED WORK &amp; CONCEPTS</div>
+            <h2 class="section-title">Made for your kind of <em>neighborhood</em> business.</h2>
+          </div>
+          <p class="section-lede">
+            Never a stiff corporate template. Every site is tailored around how real local customers find you, trust you, and pick up the phone.
+          </p>
+        </div>
+
+        <!-- ELEVATED FEATURED CLIENT CASE STUDY: SUPERSERV -->
+        <article class="featured-client" aria-labelledby="superserv-title">
+          <div class="featured-client-main">
+            <div class="featured-badges">
+              <span class="badge badge-forest">FEATURED CLIENT</span>
+              <span class="badge badge-outline">CATERING · SRI LANKA</span>
+            </div>
+
+            <h3 class="featured-title" id="superserv-title">
+              SuperServ — serving great food at scale.
+            </h3>
+
+            <p class="featured-copy">
+              We designed and built the official website for SuperServ, one of Sri Lanka’s leading catering companies. The site organizes corporate catering, event services, client credentials, downloadable brochures, and recruitment into one clear, effortless experience.
+            </p>
+
+            <div class="featured-outcomes">
+              <div class="outcome-item">
+                <strong>7</strong>
+                <span>Custom structured sections</span>
+              </div>
+              <div class="outcome-item">
+                <strong>1-Tap</strong>
+                <span>Direct catering enquiry flow</span>
+              </div>
+              <div class="outcome-item">
+                <strong>100%</strong>
+                <span>Mobile-first &amp; lightweight</span>
+              </div>
+            </div>
+
+            <div class="client-pages" aria-label="Pages delivered for SuperServ">
+              <span>Home</span>
+              <span>About Us</span>
+              <span>Services</span>
+              <span>Our Clients</span>
+              <span>Work For Us</span>
+              <span>Downloads</span>
+              <span>Contact Us</span>
+            </div>
+          </div>
+
+          <div class="featured-client-aside">
+            <div class="client-monogram-card">
+              <span class="monogram-letter" aria-hidden="true">S<span>✳</span></span>
+              <span class="monogram-url">superserv.lk</span>
+              <p>Live production website serving corporate &amp; private event clients nationwide.</p>
+              <a
+                class="btn btn-light"
+                href="https://superserv.lk"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Visit superserv.lk <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- CONCEPT SHOWCASE CARDS -->
+        <div class="concepts-intro">
+          <span class="eyebrow">TAILORED CONCEPT STARTING POINTS</span>
+          <p>Explore how we shape a site around your trade—click any card to see what’s built in.</p>
+        </div>
+
+        <div class="work-grid">
+          <!-- CARD 1: AUTO REPAIR -->
+          <article class="work-card work-card-auto">
+            <div class="work-media">
+              <img
+                src="assets/auto-garage.png"
+                alt="Independent neighborhood auto repair shop with a classic car in warm afternoon light"
+                width="1200"
+                height="800"
+                loading="lazy"
+              />
+              <span class="work-index">01 / AUTO REPAIR</span>
+            </div>
+            <div class="work-body">
+              <h3>More trust before they turn the key.</h3>
+              <p>Services, verified customer reviews, shop hours, and one-tap calling right where local drivers look first.</p>
+              <div class="tag-row">
+                <span>Click-to-call</span>
+                <span>Google reviews</span>
+                <span>Maps &amp; hours</span>
+              </div>
+              <button
+                class="work-expand-btn"
+                type="button"
+                data-work-toggle
+                aria-expanded="false"
+                aria-controls="work-details-auto"
+              >
+                <span>What’s inside this build</span>
+                <span class="expand-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="work-details" id="work-details-auto" hidden>
+                <ul>
+                  <li>Service breakdown (brakes, diagnostics, MOT/inspection, oil)</li>
+                  <li>Pinned “Call the shop” &amp; “Get directions” mobile bar</li>
+                  <li>Real review highlights &amp; warranty reassurance</li>
+                </ul>
+                <a class="inline-cta" href="#contact" data-prefill-business="Auto Repair">
+                  Request an auto shop mockup ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 2: RESTAURANT / BISTRO -->
+          <article class="work-card work-card-bistro">
+            <div class="work-media">
+              <img
+                src="assets/bistro-table.png"
+                alt="Warm neighborhood bistro table set with brunch plates, coffee, and terracotta ceramics"
+                width="1200"
+                height="800"
+                loading="lazy"
+              />
+              <span class="work-index">02 / RESTAURANT &amp; CAFÉ</span>
+            </div>
+            <div class="work-body">
+              <h3>Put your menu in the spotlight.</h3>
+              <p>A warm, appetizing welcome, an easy-to-browse mobile menu, and a direct path to reserve or order.</p>
+              <div class="tag-row">
+                <span>Mobile menu</span>
+                <span>Reservations</span>
+                <span>Opening hours</span>
+              </div>
+              <button
+                class="work-expand-btn"
+                type="button"
+                data-work-toggle
+                aria-expanded="false"
+                aria-controls="work-details-bistro"
+              >
+                <span>What’s inside this build</span>
+                <span class="expand-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="work-details" id="work-details-bistro" hidden>
+                <ul>
+                  <li>Clean, fast HTML menu (no pinching zoomed-out PDFs)</li>
+                  <li>Dietary badges, specials highlight &amp; table booking link</li>
+                  <li>Neighborhood map, parking tips &amp; private dining enquiry</li>
+                </ul>
+                <a class="inline-cta" href="#contact" data-prefill-business="Restaurant / Café">
+                  Request a restaurant mockup ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 3: PLUMBING / HOME TRADES -->
+          <article class="work-card work-card-plumb">
+            <div class="work-media">
+              <img
+                src="assets/plumbing-craft.png"
+                alt="Modern brass and copper plumbing craftsmanship in a sunlit renovated home"
+                width="1200"
+                height="800"
+                loading="lazy"
+              />
+              <span class="work-index">03 / PLUMBING &amp; TRADES</span>
+            </div>
+            <div class="work-body">
+              <h3>Get the call when it matters most.</h3>
+              <p>Clear emergency contact, upfront service areas, and licensing badges that turn panicked searches into booked jobs.</p>
+              <div class="tag-row">
+                <span>24/7 call-out</span>
+                <span>Service areas</span>
+                <span>Quote form</span>
+              </div>
+              <button
+                class="work-expand-btn"
+                type="button"
+                data-work-toggle
+                aria-expanded="false"
+                aria-controls="work-details-plumb"
+              >
+                <span>What’s inside this build</span>
+                <span class="expand-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="work-details" id="work-details-plumb" hidden>
+                <ul>
+                  <li>Prominent emergency phone CTA &amp; rapid quote request form</li>
+                  <li>Local town/postcode coverage list for local Google SEO</li>
+                  <li>Credentials, insurance proof &amp; before/after job photos</li>
+                </ul>
+                <a class="inline-cta" href="#contact" data-prefill-business="Plumbing / Trades">
+                  Request a trades mockup ↗
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <section class="benefits-section" id="benefits"><div class="section-wrap benefits-inner"><div class="benefits-intro"><div class="eyebrow eyebrow-light">YOUR NEXT CUSTOMER IS ALREADY LOOKING</div><h2>Make it easy<br />to choose you.</h2><p>People search nearby, scan a few options, and make a call. Your website should help them feel confident enough to make it yours.</p><a class="button button-light" href="#contact">Let’s make that happen <span>↗</span></a></div><div class="benefit-list"><article><span class="benefit-number">01</span><div class="benefit-icon">⌕</div><div><h3>Show up with confidence</h3><p>Your services, location, and real customer reviews all in one easy-to-find place.</p></div><span class="benefit-arrow">↗</span></article><article><span class="benefit-number">02</span><div class="benefit-icon">↗</div><div><h3>Turn a visit into a call</h3><p>Big, obvious next steps make it simple to book, call, get directions, or ask for a quote.</p></div><span class="benefit-arrow">↗</span></article><article><span class="benefit-number">03</span><div class="benefit-icon">▣</div><div><h3>Look good on every screen</h3><p>Fast-loading pages that are made for the phones your customers already use.</p></div><span class="benefit-arrow">↗</span></article><article><span class="benefit-number">04</span><div class="benefit-icon">♡</div><div><h3>Feel like the real you</h3><p>A clear, characterful online home that makes a small business feel local, capable, and trusted.</p></div><span class="benefit-arrow">↗</span></article></div></div></section>
+    <!-- BEFORE & AFTER / WHY A PROPER WEBSITE MATTERS -->
+    <section class="compare-section section-pad" id="before-after" data-reveal>
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="eyebrow">WHY A PROPER WEBSITE MATTERS</div>
+            <h2 class="section-title">Turn a quick search into a <em>confident</em> call.</h2>
+          </div>
+          <p class="section-lede">
+            People search nearby, scan two or three options on their phone, and call the one that feels trustworthy. See the difference a crafted site makes.
+          </p>
+        </div>
 
-    <section class="pricing-section section-wrap" id="pricing"><div class="pricing-heading"><div><div class="eyebrow">STRAIGHTFORWARD FROM DAY ONE</div><h2>Good work.<br /><span>Clear numbers.</span></h2></div><p>Start with what you need today. We’ll make sure it has room to grow with you.</p></div><div class="pricing-card"><div class="price-main"><span class="price-label">THE SMALL BUSINESS STARTER</span><div class="price-line"><strong>$199</strong><span>one-time<br />project price</span></div><p>A proper online home, ready to help your next customer find you.</p><a class="button button-dark" href="#contact">Let’s get started <span>↗</span></a><small>NO HIDDEN FEES &nbsp; · &nbsp; FRIENDLY, HANDS-ON SERVICE</small></div><div class="price-includes"><span class="price-label">HERE’S WHAT’S INCLUDED</span><ul><li><span>✳</span> Custom one-page website</li><li><span>✳</span> Works beautifully on mobile</li><li><span>✳</span> Click-to-call, map, and contact form</li><li><span>✳</span> Basic search setup</li><li><span>✳</span> Hosting setup guidance</li><li><span>✳</span> Up to 2 rounds of refinements</li></ul><div class="delivery-note"><span>↗</span><p><strong>Ready in about 5 business days</strong><br />Once we have your content and photos.</p></div></div><div class="price-aside"><span class="asterisk">✳</span><p>Need online booking, a bigger site, or something custom?</p><a href="#contact">Tell us what you have in mind ↗</a></div></div><p class="price-fineprint">Domain registration and any paid third-party services are billed separately. We’ll explain any ongoing costs before you commit.</p></section>
+        <!-- INTERACTIVE BEFORE / AFTER SWITCHER -->
+        <div class="compare-widget" data-compare>
+          <div class="compare-controls" role="tablist" aria-label="Compare before and after a Local Made website">
+            <button
+              class="compare-tab"
+              type="button"
+              role="tab"
+              id="compare-tab-before"
+              data-compare-tab="before"
+              aria-selected="false"
+              aria-controls="compare-panel-before"
+              tabindex="-1"
+            >
+              <span class="compare-dot dot-before" aria-hidden="true"></span>
+              Before: Outdated listing
+            </button>
+            <button
+              class="compare-tab is-active"
+              type="button"
+              role="tab"
+              id="compare-tab-after"
+              data-compare-tab="after"
+              aria-selected="true"
+              aria-controls="compare-panel-after"
+            >
+              <span class="compare-dot dot-after" aria-hidden="true"></span>
+              After: Local Made site
+            </button>
+          </div>
 
-    <section class="about-section section-wrap"><div class="about-art"><div class="about-stamp">SMALL TEAM<br />BIG CARE <span>✳</span></div><div class="about-shape"><div class="sun"></div><div class="hill hill-back"></div><div class="hill hill-front"></div><div class="about-plant plant-one">✳</div><div class="about-plant plant-two">✳</div></div><div class="about-caption">GOOD PEOPLE. GOOD WORK. GOOD LOCAL BUSINESSES.</div></div><div class="about-copy"><div class="eyebrow">A LITTLE ABOUT US</div><h2>Small team.<br /><span>All in your corner.</span></h2><p>We’re two friends who care about helping good local businesses do well. You’ll work directly with us—no handoffs, no confusing process, just a thoughtful website built around what makes your business yours.</p><p>We’re starting with the businesses that keep a community going: the garage that knows your car, the restaurant that knows your order, and the tradesperson who picks up the phone.</p><div class="about-signoff"><span>R</span><div><strong>Ryan &amp; a friend</strong><small>YOUR SMALL, HANDS-ON WEB TEAM</small></div><span class="about-scribble">with care ↗</span></div></div></section>
+          <div class="compare-stage">
+            <!-- BEFORE PANEL -->
+            <div
+              class="compare-panel compare-before"
+              role="tabpanel"
+              id="compare-panel-before"
+              aria-labelledby="compare-tab-before"
+              data-compare-panel="before"
+              hidden
+            >
+              <div class="compare-panel-copy">
+                <span class="compare-kicker">WITHOUT A PROPER WEBSITE</span>
+                <h3>Great work in real life, invisible online.</h3>
+                <p>When customers only find a sparse directory listing or a broken 2014 site, they hesitate—and tap the next business on the map.</p>
+                <ul class="compare-list list-before">
+                  <li>Phone number buried or not clickable on mobile</li>
+                  <li>No clear list of services, hours, or areas covered</li>
+                  <li>Menus stuck in tiny, slow-loading PDF attachments</li>
+                  <li>Great word-of-mouth reviews hidden where nobody sees them</li>
+                </ul>
+              </div>
+              <div class="compare-mock mock-before" aria-hidden="true">
+                <div class="mock-card-muted">
+                  <div class="mock-bar-muted">directory-listing.net/shop-4821</div>
+                  <div class="mock-body-muted">
+                    <span class="mock-warn">⚠ No website linked</span>
+                    <strong>Local Business #4821</strong>
+                    <p>Hours may vary · Call to confirm services · Menu unavailable on mobile.</p>
+                    <div class="mock-dead-row">
+                      <span>No photos</span>
+                      <span>No booking</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
 
-    <section class="contact-section" id="contact"><div class="section-wrap contact-inner"><div class="contact-copy"><div class="eyebrow eyebrow-light">HAVE A GOOD ONE IN MIND?</div><h2>Let’s make your<br />next move <span>easy.</span></h2><p>Tell us a little about your business. We’ll get back to you personally and figure out a good next step together.</p><div class="direct-contact"><a href="mailto:ryanchandupa@gmail.com"><span class="direct-icon">↗</span><span><small>DROP US A NOTE</small><strong>ryanchandupa@gmail.com</strong></span></a><a href="https://wa.me/94767350101" target="_blank" rel="noreferrer"><span class="direct-icon">☏</span><span><small>WHATSAPP US</small><strong>+94 76 735 0101</strong></span></a></div><div class="contact-locations">WORKING WITH GOOD PEOPLE IN &nbsp; <strong>TEXAS · UK · CANADA</strong></div></div><form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST"><input type="hidden" name="access_key" value="3292d04b-1a98-4895-871b-8190f2ca0e60" /><input type="hidden" name="subject" value="New website enquiry — Local Made" /><input type="checkbox" name="botcheck" class="botcheck" tabindex="-1" autocomplete="off" /><div class="form-heading"><strong>Tell us what you’re working on.</strong><span>We’ll take it from there.</span></div><label>Your name<input name="name" type="text" placeholder="e.g. Jamie Smith" required /></label><label>Business name<input name="business" type="text" placeholder="e.g. Northside Auto" required /></label><div class="form-row"><label>Email address<input name="email" type="email" placeholder="you@yourbusiness.com" required /></label><label class="phone-field"><span class="phone-label">Phone <span class="optional">OPTIONAL</span></span><input name="phone" type="tel" placeholder="(555) 000-0000" /></label></div><label>What do you have in mind?<textarea name="message" rows="3" placeholder="A new website, more calls, a better online menu…" required></textarea></label><button class="button button-light submit-button" type="submit">Send your note <span>↗</span></button><small class="form-note">Your note will be sent securely through our contact form.</small><p class="form-success" aria-live="polite"></p></form></div></section>
+            <!-- AFTER PANEL -->
+            <div
+              class="compare-panel compare-after is-active"
+              role="tabpanel"
+              id="compare-panel-after"
+              aria-labelledby="compare-tab-after"
+              data-compare-panel="after"
+            >
+              <div class="compare-panel-copy">
+                <span class="compare-kicker">WITH A LOCAL MADE WEBSITE</span>
+                <h3>Instant trust, clear services, one tap to call.</h3>
+                <p>Your site greets neighbors like you do in person—warm, clear, and built so booking, calling, or getting directions takes seconds.</p>
+                <ul class="compare-list list-after">
+                  <li>Big, unmistakable click-to-call &amp; quote buttons on every screen</li>
+                  <li>Services, neighborhoods, and hours laid out with zero guesswork</li>
+                  <li>Fast, scannable mobile menus &amp; real shop photography</li>
+                  <li>Your best customer reviews highlighted right beside your CTA</li>
+                </ul>
+              </div>
+              <div class="compare-mock mock-after" aria-hidden="true">
+                <div class="mock-card-vivid">
+                  <div class="mock-bar-vivid">yourlocalshop.com &nbsp;·&nbsp; ★ 4.9</div>
+                  <div class="mock-body-vivid">
+                    <span class="mock-live">● OPEN TODAY · FAST RESPONSE</span>
+                    <strong>Trusted by 200+ neighbors.</strong>
+                    <p>Clear services, honest pricing, and real people ready to help.</p>
+                    <div class="mock-live-actions">
+                      <span class="mock-cta-pill">Call Now ↗</span>
+                      <span class="mock-dir-pill">Directions</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 CORE BENEFITS -->
+        <div class="benefits-grid">
+          <article class="benefit-card">
+            <span class="benefit-num">01</span>
+            <h3>Show up with confidence</h3>
+            <p>Your services, location, and real customer reviews all in one warm, easy-to-find online home.</p>
+          </article>
+          <article class="benefit-card">
+            <span class="benefit-num">02</span>
+            <h3>Turn a visit into a call</h3>
+            <p>Clear, obvious next steps make it effortless to call, book, browse a menu, or ask for a quote.</p>
+          </article>
+          <article class="benefit-card">
+            <span class="benefit-num">03</span>
+            <h3>Look sharp on every phone</h3>
+            <p>Fast-loading pages crafted specifically for the phones your local customers already use.</p>
+          </article>
+          <article class="benefit-card">
+            <span class="benefit-num">04</span>
+            <h3>Feel like the real you</h3>
+            <p>Handcrafted design with real personality—never a cold, generic template that looks like everyone else.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS (5-DAY PROCESS) -->
+    <section class="process-section section-pad" id="process" data-reveal>
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="eyebrow">HOW IT WORKS</div>
+            <h2 class="section-title">From first hello to live site in <em>five days</em>.</h2>
+          </div>
+          <p class="section-lede">
+            You’re busy running your business. We keep the whole process light, personal, and completely jargon-free.
+          </p>
+        </div>
+
+        <ol class="process-grid">
+          <li class="process-step">
+            <span class="step-day">DAY 01</span>
+            <h3>Quick Chat</h3>
+            <p>A 15-minute chat over WhatsApp or email. Tell us what you do, who you serve, and share any photos or reviews you already have.</p>
+          </li>
+          <li class="process-step">
+            <span class="step-day">DAY 02</span>
+            <h3>Free Mockup</h3>
+            <p>We craft a custom preview built around your real business—before you commit a dollar. If you love the direction, we roll straight into the build.</p>
+          </li>
+          <li class="process-step">
+            <span class="step-day">DAYS 03–04</span>
+            <h3>Build &amp; Refine</h3>
+            <p>We code your fast, mobile-first site, wire up click-to-call, maps, and contact forms, and polish every detail with up to 2 rounds of edits.</p>
+          </li>
+          <li class="process-step">
+            <span class="step-day">DAY 05</span>
+            <h3>Launch &amp; Handover</h3>
+            <p>We guide your domain and hosting setup, test every button on real phones, and launch your new online home with full ownership in your hands.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="pricing-section section-pad" id="pricing" data-reveal>
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="eyebrow">STRAIGHTFORWARD FROM DAY ONE</div>
+            <h2 class="section-title">Good work. <em>Clear numbers.</em></h2>
+          </div>
+          <p class="section-lede">
+            Start with what you need today—one honest project price, zero surprise retainers, and room to grow when you’re ready.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- TIER 1: $199 STARTER -->
+          <article class="pricing-card pricing-featured">
+            <div class="pricing-card-top">
+              <span class="pricing-badge">MOST POPULAR · ONE-TIME</span>
+              <h3 class="pricing-name">The Small Business Starter</h3>
+              <div class="price-figure">
+                <strong>$199</strong>
+                <span>one-time<br />project price</span>
+              </div>
+              <p class="pricing-desc">
+                A complete, custom-crafted online home ready to turn local Google searches into real calls and enquiries.
+              </p>
+            </div>
+
+            <ul class="pricing-list">
+              <li><span aria-hidden="true">✳</span> Custom one-page website built around your shop</li>
+              <li><span aria-hidden="true">✳</span> Mobile-first layout tested on real phones</li>
+              <li><span aria-hidden="true">✳</span> Click-to-call, map directions &amp; working contact form</li>
+              <li><span aria-hidden="true">✳</span> Local search (SEO) &amp; fast load foundations</li>
+              <li><span aria-hidden="true">✳</span> Hosting &amp; domain setup guidance</li>
+              <li><span aria-hidden="true">✳</span> Up to 2 rounds of refinements included</li>
+            </ul>
+
+            <div class="pricing-footer">
+              <div class="delivery-pill">
+                <strong>Ready in ~5 business days</strong> once we have your details.
+              </div>
+              <a
+                class="btn btn-primary btn-block"
+                href="#contact"
+                data-prefill-plan="The Small Business Starter ($199)"
+              >
+                Start with a free mockup <span aria-hidden="true">↗</span>
+              </a>
+              <small class="pricing-reassure">NO HIDDEN FEES · PAY ONLY WHEN YOU LOVE THE MOCKUP</small>
+            </div>
+          </article>
+
+          <!-- TIER 2: FULL SHOP -->
+          <article class="pricing-card pricing-growth">
+            <div class="pricing-card-top">
+              <span class="pricing-badge badge-subtle">MULTI-PAGE &amp; CUSTOM</span>
+              <h3 class="pricing-name">The Full Shop</h3>
+              <div class="price-figure">
+                <strong>From $449</strong>
+                <span>one-time<br />custom scope</span>
+              </div>
+              <p class="pricing-desc">
+                For established local businesses that need multiple pages, browsable restaurant menus, online booking, or custom quote flows.
+              </p>
+            </div>
+
+            <ul class="pricing-list">
+              <li><span aria-hidden="true">✳</span> Everything in The Small Business Starter</li>
+              <li><span aria-hidden="true">✳</span> 3 to 6 custom pages (Services, Menu, Gallery, About)</li>
+              <li><span aria-hidden="true">✳</span> Online booking, table reservations, or quote forms</li>
+              <li><span aria-hidden="true">✳</span> Copywriting polish &amp; photo curation support</li>
+              <li><span aria-hidden="true">✳</span> 30 days of complimentary post-launch tweaks</li>
+            </ul>
+
+            <div class="pricing-footer">
+              <div class="delivery-pill">
+                <strong>Ready in 7–10 business days</strong> tailored to your scope.
+              </div>
+              <a
+                class="btn btn-secondary btn-block"
+                href="#contact"
+                data-prefill-plan="The Full Shop (From $449)"
+              >
+                Tell us what you have in mind <span aria-hidden="true">↗</span>
+              </a>
+              <small class="pricing-reassure">CUSTOM QUOTE IN 24 HOURS · ZERO AGENCY MARKUP</small>
+            </div>
+          </article>
+        </div>
+
+        <p class="price-fineprint">
+          Domain registration and any paid third-party tools (such as booking apps) are billed directly by those providers. We’ll walk you through any ongoing costs clearly before you commit.
+        </p>
+      </div>
+    </section>
+
+    <!-- ABOUT RYAN & TEAM -->
+    <section class="about-section section-pad" id="about" data-reveal>
+      <div class="container about-grid">
+        <div class="about-visual">
+          <figure class="studio-frame">
+            <img
+              src="assets/studio-craft.png"
+              alt="Sunlit studio desk with sketchbook, coffee mug, color swatches, and plants where two friends craft websites for local businesses"
+              width="1200"
+              height="800"
+              loading="lazy"
+            />
+            <figcaption>Two friends, one sunlit desk, zero agency bloat.</figcaption>
+          </figure>
+          <div class="about-stamp" aria-hidden="true">
+            SMALL TEAM<br />BIG CARE <span>✳</span>
+          </div>
+        </div>
+
+        <div class="about-copy">
+          <div class="eyebrow">A LITTLE ABOUT US</div>
+          <h2 class="section-title">Small team. <em>All in your corner.</em></h2>
+          <p>
+            We’re two friends who care deeply about helping good local businesses do well. When you reach out to Local Made, you talk directly with the people designing and building your site—no account managers, no handoffs, and no confusing tech speak.
+          </p>
+          <p>
+            We build for the businesses that keep a neighborhood running: the garage that knows your car, the restaurant that remembers your order, and the tradesperson who actually picks up the phone.
+          </p>
+
+          <div class="studio-values">
+            <span>Direct with the builders</span>
+            <span>Mockup before you pay</span>
+            <span>Built for real customers</span>
+          </div>
+
+          <div class="about-signoff">
+            <span class="signoff-avatar" aria-hidden="true">R</span>
+            <div>
+              <strong>Ryan &amp; a friend</strong>
+              <small>YOUR SMALL, HANDS-ON WEB TEAM</small>
+            </div>
+            <span class="signoff-note">with care ↗</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ ACCORDION -->
+    <section class="faq-section section-pad" id="faq" data-reveal>
+      <div class="container faq-layout">
+        <div class="faq-intro">
+          <div class="eyebrow">COMMON QUESTIONS</div>
+          <h2 class="section-title">Straight answers before we <em>get started</em>.</h2>
+          <p>
+            No fine-print traps. If you have a question we didn’t cover here, drop us a quick note on WhatsApp or email.
+          </p>
+          <a class="btn btn-secondary" href="#contact">Ask us anything <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <div class="faq-list" data-accordion>
+          <article class="faq-item">
+            <h3>
+              <button
+                class="faq-trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="faq-panel-1"
+                id="faq-btn-1"
+              >
+                <span>How does the free mockup work?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1" hidden>
+              <p>Tell us your business name, what you offer, and your town. Within 48 hours we’ll send over a tailored homepage preview built specifically for your business. If you love it, we build the full site; if not, you walk away owing nothing.</p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h3>
+              <button
+                class="faq-trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="faq-panel-2"
+                id="faq-btn-2"
+              >
+                <span>How quickly can my website go live?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2" hidden>
+              <p>Most Small Business Starter sites launch in about 5 business days once we have your basic details and photos. Larger multi-page or booking sites usually take 7–10 business days.</p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h3>
+              <button
+                class="faq-trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="faq-panel-3"
+                id="faq-btn-3"
+              >
+                <span>What do I need to provide to get started?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3" hidden>
+              <p>Very little! Your services list, opening hours, phone number, and a few phone photos of your shop or work are plenty. If you don’t have polished wording yet, we’ll help write clear, friendly copy for you.</p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h3>
+              <button
+                class="faq-trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="faq-panel-4"
+                id="faq-btn-4"
+              >
+                <span>What about domain names and monthly hosting?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4" hidden>
+              <p>You keep 100% ownership of your domain and hosting. We’ll guide you step-by-step to connect your domain (typically ~$12/year) and can set you up on fast, reliable free or low-cost hosting so you’re never locked into an expensive monthly plan.</p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h3>
+              <button
+                class="faq-trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="faq-panel-5"
+                id="faq-btn-5"
+              >
+                <span>Can I request edits after I see the site?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-5" role="region" aria-labelledby="faq-btn-5" hidden>
+              <p>Yes—every build includes up to 2 rounds of refinements so every headline, photo, and button feels right before we go live. Need a quick update months later? Just message us and we’ll sort it out fairly.</p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h3>
+              <button
+                class="faq-trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="faq-panel-6"
+                id="faq-btn-6"
+              >
+                <span>Where do you work, and how does payment work?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-6" role="region" aria-labelledby="faq-btn-6" hidden>
+              <p>We work remotely with independent businesses across Texas, the UK, Canada, and beyond (like SuperServ in Sri Lanka). You only pay once you’ve approved your free mockup—simple, transparent, and zero risk.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-section section-pad" id="contact" data-reveal>
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <div class="eyebrow">START WITH A FREE MOCKUP</div>
+          <h2 class="section-title">Let’s make your next move <em>easy.</em></h2>
+          <p class="contact-lede">
+            Tell us a little about your business. Ryan will reply personally—usually within a few hours—and we’ll map out a free mockup together.
+          </p>
+
+          <div class="direct-contact">
+            <a class="direct-card" href="mailto:ryanchandupa@gmail.com">
+              <span class="direct-icon" aria-hidden="true">✉</span>
+              <span>
+                <small>DROP US AN EMAIL</small>
+                <strong>ryanchandupa@gmail.com</strong>
+              </span>
+              <span class="direct-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a
+              class="direct-card"
+              href="https://wa.me/94767350101"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="direct-icon" aria-hidden="true">☏</span>
+              <span>
+                <small>MESSAGE ON WHATSAPP</small>
+                <strong>+94 76 735 0101</strong>
+              </span>
+              <span class="direct-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+
+          <div class="contact-markets">
+            <span class="status-dot" aria-hidden="true"></span>
+            Working with good local businesses in <strong>Texas · UK · Canada</strong>
+          </div>
+        </div>
+
+        <form
+          class="contact-form"
+          id="contact-form"
+          action="https://api.web3forms.com/submit"
+          method="POST"
+          novalidate
+        >
+          <input type="hidden" name="access_key" value="3292d04b-1a98-4895-871b-8190f2ca0e60" />
+          <input type="hidden" name="subject" value="New website enquiry — Local Made" />
+          <input type="hidden" name="business_type" id="business-type-input" value="" />
+          <input type="checkbox" name="botcheck" class="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+          <div class="form-header">
+            <h3>Tell us what you’re working on.</h3>
+            <p>Pick your trade (optional) and send a quick note—we’ll take it from there.</p>
+          </div>
+
+          <div class="chip-group" data-chip-group role="group" aria-label="Business type">
+            <button type="button" class="chip-btn" data-chip="Auto Repair" aria-pressed="false">Auto Repair</button>
+            <button type="button" class="chip-btn" data-chip="Restaurant / Café" aria-pressed="false">Restaurant / Café</button>
+            <button type="button" class="chip-btn" data-chip="Plumbing / Trades" aria-pressed="false">Plumbing / Trades</button>
+            <button type="button" class="chip-btn" data-chip="Catering" aria-pressed="false">Catering</button>
+            <button type="button" class="chip-btn" data-chip="Other Local Shop" aria-pressed="false">Other Local Shop</button>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="field-name">Your name</label>
+              <input id="field-name" name="name" type="text" placeholder="e.g. Jamie Smith" autocomplete="name" required />
+            </div>
+
+            <div class="form-field">
+              <label for="field-business">Business name</label>
+              <input id="field-business" name="business" type="text" placeholder="e.g. Northside Auto" autocomplete="organization" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="field-email">Email address</label>
+              <input id="field-email" name="email" type="email" placeholder="you@yourbusiness.com" autocomplete="email" required />
+            </div>
+
+            <div class="form-field">
+              <label for="field-phone">Phone <span class="optional-tag">OPTIONAL</span></label>
+              <input id="field-phone" name="phone" type="tel" placeholder="(555) 000-0000" autocomplete="tel" />
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="field-message">What do you have in mind?</label>
+            <textarea
+              id="field-message"
+              name="message"
+              rows="4"
+              placeholder="A fresh website, more local calls, an easy mobile menu, or a free mockup…"
+              required
+            ></textarea>
+          </div>
+
+          <button class="btn btn-primary btn-lg submit-button" type="submit">
+            Send your note <span aria-hidden="true">↗</span>
+          </button>
+
+          <small class="form-note">Sent securely straight to Ryan’s inbox. No spam, ever.</small>
+          <p class="form-success" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
   </main>
 
-  <footer class="site-footer section-wrap"><a class="brand footer-brand" href="#top"><span class="brand-mark">L<span>.</span></span><span>local<span class="brand-light">made</span></span></a><span>GOOD WEBSITES FOR GOOD LOCAL BUSINESSES.</span><div><a href="mailto:ryanchandupa@gmail.com">EMAIL</a><a href="https://wa.me/94767350101" target="_blank" rel="noreferrer">WHATSAPP</a><span>© <span id="year"></span> LOCAL MADE</span></div></footer>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <a class="brand footer-brand" href="#top" aria-label="Local Made home">
+          <span class="brand-mark" aria-hidden="true">L<span class="brand-dot">.</span></span>
+          <span class="brand-wordmark">local<span class="brand-light">made</span></span>
+        </a>
+        <p class="footer-tagline">
+          Warm, hardworking websites for the independent local businesses that keep town running.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <span class="footer-heading">EXPLORE</span>
+        <ul class="footer-links">
+          <li><a href="#work">Selected Work</a></li>
+          <li><a href="#before-after">Why a Website</a></li>
+          <li><a href="#process">5-Day Process</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <span class="footer-heading">GET IN TOUCH</span>
+        <ul class="footer-links">
+          <li><a href="mailto:ryanchandupa@gmail.com">ryanchandupa@gmail.com</a></li>
+          <li><a href="https://wa.me/94767350101" target="_blank" rel="noopener noreferrer">WhatsApp +94 76 735 0101</a></li>
+          <li><a href="https://superserv.lk" target="_blank" rel="noopener noreferrer">Featured: SuperServ ↗</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>SERVING TEXAS · UNITED KINGDOM · CANADA</span>
+      <span>© <span id="year"></span> Local Made. Crafted with care.</span>
+    </div>
+  </footer>
+
   <script src="script.js"></script>
 </body>
 </html>
